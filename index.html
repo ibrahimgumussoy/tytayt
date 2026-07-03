@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YKS (TYT - AYT) Detaylı Soru Takip Paneli</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>YKS Soru Takip</h1>
+    <div class="subtitle">TYT ve AYT derslerinin soru dağılımlarını günlük kaydet</div>
+
+    <div class="date-picker">
+        <label for="logDate">Çalışma Tarihi:</label>
+        <input type="date" id="logDate">
+    </div>
+
+    <!-- Sekme Butonları -->
+    <div class="tabs-container">
+        <button id="tab-tyt" class="tab-btn active">TYT</button>
+        <button id="tab-ayt" class="tab-btn">AYT</button>
+    </div>
+
+    <!-- TYT İçerik Alanı -->
+    <div id="tyt-content" class="tab-content active"></div>
+
+    <!-- AYT İçerik Alanı -->
+    <div id="ayt-content" class="tab-content"></div>
+
+    <button class="btn-save" id="btnSave">Tüm Verileri Kaydet</button>
+
+    <!-- Genel Rapor -->
+    <div class="summary-box">
+        <div class="summary-title" id="summaryTitle">Bugünün Genel Raporu (TYT)</div>
+        <div class="summary-stats">
+            <div class="stat-item">
+                <span class="stat-val v-s" id="totalSoru">0</span>
+                <span class="stat-lbl">Soru</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-val v-d" id="totalDogru">0</span>
+                <span class="stat-lbl">Doğru</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-val v-y" id="totalYanlis">0</span>
+                <span class="stat-lbl">Yanlış</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-val v-b" id="totalBos">0</span>
+                <span class="stat-lbl">Boş</span>
+            </div>
+            <div class="stat-item" style="background: #ebf8ff; border-color: #bee3f8;">
+                <span class="stat-val v-net" id="totalNet">0.00</span>
+                <span class="stat-lbl">Net</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

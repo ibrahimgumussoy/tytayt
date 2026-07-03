@@ -1,0 +1,244 @@
+:root {
+    --bg-color: #f4f6f9;
+    --card-bg: #ffffff;
+    --text-main: #333333;
+    --text-muted: #666666;
+    --primary: #4a90e2;
+    --success: #2ec4b6;
+    --danger: #e71d36;
+    --warning: #ff9f1c;
+    --info: #00b4d8;
+    --border-radius: 12px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 800px;
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 5px;
+    font-size: 24px;
+    color: #222;
+}
+
+.subtitle {
+    text-align: center;
+    color: var(--text-muted);
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.date-picker {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #eef2f7;
+    padding: 10px 15px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.date-picker label {
+    font-weight: 600;
+}
+
+.date-picker input {
+    border: none;
+    background: transparent;
+    font-size: 16px;
+    font-weight: bold;
+    color: var(--primary);
+    outline: none;
+    cursor: pointer;
+}
+
+/* Sekme (Tabs) Tasarımı */
+.tabs-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.tab-btn {
+    flex: 1;
+    padding: 12px;
+    background: #e2e8f0;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #4a5568;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.tab-btn.active {
+    background: var(--primary);
+    color: white;
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+.lesson-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.lesson-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    border-bottom: 2px solid #edf2f7;
+    padding-bottom: 5px;
+}
+
+.lesson-name {
+    font-weight: 700;
+    font-size: 16px;
+    color: #2d3748;
+}
+
+.lesson-net-badge {
+    background: #e2e8f0;
+    color: #4a5568;
+    padding: 3px 8px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.inputs-container {
+    display: flex;
+    gap: 12px;
+    width: 100%;
+}
+
+.input-box {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.input-box label {
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.lbl-s { color: var(--info); }
+.lbl-d { color: var(--success); }
+.lbl-y { color: var(--danger); }
+.lbl-b { color: var(--warning); }
+
+.input-box input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    text-align: center;
+    font-size: 15px;
+    outline: none;
+}
+
+.input-box input:focus {
+    border-color: var(--primary);
+}
+
+.btn-save {
+    width: 100%;
+    padding: 14px;
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+    margin-top: 15px;
+}
+
+.btn-save:hover {
+    background-color: #357abd;
+}
+
+.summary-box {
+    margin-top: 25px;
+    background: #edf2f7;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.summary-title {
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 10px;
+    text-align: center;
+    color: #4a5568;
+}
+
+.summary-stats {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+    text-align: center;
+}
+
+.stat-item {
+    background: white;
+    padding: 10px 5px;
+    border-radius: 6px;
+    border: 1px solid #e2e8f0;
+}
+
+.stat-val {
+    font-size: 16px;
+    font-weight: 800;
+    display: block;
+}
+
+.v-s { color: var(--info); }
+.v-d { color: var(--success); }
+.v-y { color: var(--danger); }
+.v-b { color: var(--warning); }
+.v-net { color: var(--primary); }
+
+.stat-lbl {
+    font-size: 11px;
+    color: var(--text-muted);
+    font-weight: 600;
+}
